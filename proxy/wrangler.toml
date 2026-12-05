@@ -1,0 +1,7 @@
+name = "discvault-lookup"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Replace with the exact address your app is served from, e.g. https://example.github.io
+ALLOWED_ORIGIN = ""
